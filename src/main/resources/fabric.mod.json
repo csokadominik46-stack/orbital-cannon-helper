@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "orbital-cannon-helper",
+  "version": "${version}",
+  "name": "Orbital Cannon Helper",
+  "description": "Client-side head-snapping binary programmer for orbital strike cannons.",
+  "authors": ["OrbitalOperator"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.orbitalcannon.OrbitalCannonClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
